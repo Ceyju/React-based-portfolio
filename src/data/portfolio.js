@@ -6,7 +6,7 @@ export const profile = {
   github: 'https://github.com/Ceyju',
   githubHandle: 'Ceyju',
   summary:
-    'Full-stack developer specializing in backend architecture, SQL optimization, and healthcare information systems. I build production-grade systems that reduce operational overhead, enforce compliance, and make critical data more reliable.',
+    'Full-stack developer specializing in backend architecture, SQL optimization, and information systems. I build production-grade systems that reduce operational overhead, enforce compliance, and make critical data more reliable.',
   specialties: ['Backend architecture', 'Database Management', 'SQL optimization', 'API Integration', 'Workflow Automation'],
   education: {
     school: 'Bicol University',
@@ -22,20 +22,34 @@ export const profile = {
 
 export const experience = [
   {
-    role: 'Computer Maintenance Technologist I',
-    organization: 'Jose R. Reyes Memorial Medical Center',
-    team: 'Integrated Management Information System Section',
-    period: 'Feb 2026 — Jun 2026',
-    code: 'JRRMMC.26',
+    role: 'Technical Project Specialist',
+    organization: 'University of the Philippines Manila',
+    team: 'National Telehealth Center',
+    period: 'Sep 16, 2026 — Present',
+    code: 'UPM.26',
     highlights: [
-      'Designed and deployed a secure Patient Safety Incident Reporting System with multi-patient cases and audit-ready analytics.',
-      'Built a kiosk-integrated Hospital Client Experience Survey with centralized, real-time reporting.',
-      'Engineered a Hospital Information System spanning clinical reports, image annotation, orders, and role-based dashboards.',
-      'Hardened and deployed internal systems with rate limiting and access controls under real hospital load.',
+      'Developed the National Birth Defects Surveillance dashboard with interactive regional and provincial maps, case filters, charts, and a colorblind-friendly display mode.',
+      'Built analytics APIs and PostgreSQL queries, aligned dashboard totals with case-search records, and applied facility-level access controls.',
+      'Developed Looker Studio visualization pilots and BigQuery queries for surveillance, birth defect profiles, and maternal risk analysis.',
+      'Integrated L2/L3 FHIR mappings for risk assessment selections and birth defect diagnoses, documenting terminology and coding items requiring review.',
+      'Continued FHIR API testing with Google Cloud Healthcare API using synthetic resource bundles for validation, submission, and retrieval.',
     ],
   },
   {
-    role: 'Information System Analyst III',
+    role: 'Computer Maintenance Technologist',
+    organization: 'Jose R. Reyes Memorial Medical Center',
+    team: 'Integrated Management Information System Section',
+    period: 'Feb 2026 — Present',
+    code: 'JRRMMC.26',
+    highlights: [
+      'Developed patient safety incident reporting workflows, including multi-patient reports and server-side IP capture for submission tracing.',
+      'Enhanced the hospital client experience kiosk with live queue-counter monitoring and an animated queue-ticket preview.',
+      'Improved QR wristband workflows with encounter-aware patient details, printable QR codes, and ward-based medication visibility.',
+      'Developed and refined hospital information, cancer registry, and HACT workflows, including clinical forms, validation, patient search, access controls, and error reporting.',
+    ],
+  },
+  {
+    role: 'Information System Analyst',
     organization: 'Department of Health',
     team: 'Knowledge Management & Information Technology Services',
     period: 'Mar 2025 — Dec 2025',

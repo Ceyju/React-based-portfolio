@@ -20,7 +20,7 @@ export default function ResumePage() {
           <span className="panel-label">DOCUMENT // VERIFIED</span>
           <h2>KURT ANGELO<br />B. MEJORADA</h2>
           <p>Full-stack developer specializing in backend architecture, SQL optimization, and healthcare information systems.</p>
-          <dl><div><dt>FORMAT</dt><dd>PDF / 1 PAGE</dd></div><div><dt>ACCESS</dt><dd>PUBLIC</dd></div><div><dt>REVISION</dt><dd>2026</dd></div></dl>
+          <dl><div><dt>FORMAT</dt><dd>PDF / 2 PAGES</dd></div><div><dt>ACCESS</dt><dd>PUBLIC</dd></div><div><dt>REVISION</dt><dd>2026</dd></div></dl>
           <ActionLink href={resumeUrl} download>DOWNLOAD PDF</ActionLink>
           <ActionLink href={resumeUrl} secondary newTab>OPEN IN NEW TAB</ActionLink>
         </aside>
