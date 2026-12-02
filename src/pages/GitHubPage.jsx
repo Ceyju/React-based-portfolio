@@ -1,29 +1,14 @@
 import PageShell from '../components/PageShell';
-import { skills } from '../data/portfolio';
+import GitlogueReplay from '../components/GitlogueReplay';
 import { useGitHubData } from '../hooks/useGitHubData';
-
-const colors = ['#f75049', '#00e8aa', '#52d7ff', '#f4d35e', '#a78bfa', '#ff8c42'];
 
 export default function GitHubPage() {
   const { data, loading } = useGitHubData();
-  const total = data.languages.reduce((sum, language) => sum + language.bytes, 0) || 1;
-  const sourceLabel = loading ? 'SYNCING' : data.source === 'live' ? 'LIVE' : data.source === 'cache' ? 'CACHED' : 'FALLBACK';
 
   return (
-    <PageShell eyebrow="SYS.05 // GITHUB" title="PUBLIC TELEMETRY" description="Language evidence and recent activity from the featured public repositories." className="github-page">
+    <PageShell eyebrow="SYS.05 // GITHUB" title="PUBLIC TELEMETRY" description="A cinematic code replay and recent activity from the featured public repositories." className="github-page">
       <div className="github-grid">
-        <article className="hud-panel language-panel">
-          <div className="panel-heading"><span className="panel-label">VERIFIED LANGUAGE SIGNAL</span><span className={`sync-state ${sourceLabel.toLowerCase()}`}>{sourceLabel}</span></div>
-          <div className="language-bar" aria-label="GitHub language distribution">
-            {data.languages.map((language, index) => <span key={language.name} style={{ width: `${(language.bytes / total) * 100}%`, background: colors[index % colors.length] }} />)}
-          </div>
-          <div className="language-list">
-            {data.languages.slice(0, 6).map((language, index) => (
-              <div key={language.name}><i style={{ background: colors[index % colors.length] }} /><strong>{language.name}</strong><span>{Math.round((language.bytes / total) * 100)}%</span></div>
-            ))}
-          </div>
-          <div className="resume-skills"><span>ADDITIONAL RESUME LANGUAGES</span><p>{skills.languages.filter((item) => !data.languages.some((language) => language.name === item)).join(' / ')}</p></div>
-        </article>
+        <GitlogueReplay />
 
         <article className="hud-panel commit-panel">
           <span className="panel-label">RECENT COMMIT LOG</span>
